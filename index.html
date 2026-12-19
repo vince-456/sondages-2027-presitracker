@@ -1690,7 +1690,7 @@
           <span class="pt-tool-kicker">Scénarios</span><strong>Et si la tendance se prolongeait&nbsp;?</strong>
           <span>Prolongement expérimental de la tendance récente, avec ses limites.</span><span class="pt-tool-link">Ouvrir sur PrésiTracker ↗</span>
         </a>
-        <a class="pt-tool-card" href="https://presitracker.fr/duels/" target="_blank" rel="noopener noreferrer">
+        <a class="pt-tool-card" href="https://presitracker.fr/candidats.html" target="_blank" rel="noopener noreferrer">
           <span class="pt-tool-kicker">Second tour</span><strong>Les duels entre candidats</strong>
           <span>Résultats des hypothèses de second tour testées par les instituts.</span><span class="pt-tool-link">Explorer les duels ↗</span>
         </a>
@@ -4064,7 +4064,7 @@ const FUSION_PRESETS = [
       renderFusionsPanel();
       renderCandidatesPanel();
       renderPollSurveyFilterPanel();
-      if (typeof renderSupplementaryContent === "function") renderSupplementaryContent();
+      if (typeof window.renderSupplementaryContent === "function") window.renderSupplementaryContent();
     }
 
     function renderFusionLiveViews() {
