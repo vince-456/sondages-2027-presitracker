@@ -81,7 +81,7 @@
       const path = pts.map((p, index) => (index ? "L" : "M") + p.x.toFixed(1) + "," + p.y.toFixed(1)).join(" ");
       markup += '<path d="' + path + '" fill="none" stroke="' + color + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
       const last = pts[pts.length - 1];
-      markup += '<circle cx="' + last.x + '" cy="' + last.y + '" r="4.3" fill="' + color + '" stroke="#fff" stroke-width="1.5"/>';
+      markup += '<circle cx="' + last.x + '" cy="' + last.y + '" r="4.3" fill="' + color + '" stroke="var(--pt-surface)" stroke-width="1.5"/>';
     });
     svg.innerHTML = markup;
     if (slider) {
