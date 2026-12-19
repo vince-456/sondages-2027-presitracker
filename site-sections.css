@@ -652,3 +652,32 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
 #sideDrawer .drawer-content [class~="focus:border-blue-500"]:focus {
   border-color:var(--pt-accent) !important;
 }
+
+
+/* Espace de travail élargi : redonner au graphique une vraie largeur sur desktop. */
+main.max-w-\\[1440px\\] { max-width:1600px !important; }
+.site-header-inner { width:min(100% - 3rem,1500px) !important; }
+.site-description,.site-update-line,.latest-polls {
+  width:min(100% - 3rem,1500px) !important;
+}
+.page-intro { max-width:1500px !important; }
+@media (min-width:1280px) {
+  .workspace-grid {
+    grid-template-columns:minmax(0,1fr) minmax(22rem,24rem) !important;
+    column-gap:1.5rem !important;
+  }
+  .workspace-grid.drawer-collapsed {
+    grid-template-columns:minmax(0,1fr) 3.5rem !important;
+    column-gap:1.75rem !important;
+  }
+}
+#mainColumn,#viewContainer,#evolutionChartWrapper {
+  min-width:0;
+  width:100%;
+}
+#evolutionSvg {
+  display:block;
+  width:100% !important;
+  max-width:none !important;
+  height:auto !important;
+}
