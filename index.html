@@ -5,10 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sondages 2027 — Intentions de vote au premier tour</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
+        <style>
     .event-marker {
       fill: #64748b;
       fill-opacity: 0.16;
@@ -751,12 +748,12 @@
         pointer-events: auto;
         /* Défilement vertical géré en JavaScript pour rester fiable sur mobile. */
         touch-action: none;
-        font-size: 9px;
+        font-size: 11px;
         border-radius: 0.65rem;
       }
 
       #hoverDayPopover table {
-        font-size: 9px;
+        font-size: 11px;
       }
 
       #hoverDayPopover th,
@@ -4215,7 +4212,7 @@ const FUSION_PRESETS = [
         const y = scaleY(roundedVal);
         const isZero = roundedVal === 0;
         svgParts.push(`<line x1="${PAD.left}" y1="${y.toFixed(1)}" x2="${PAD.left + INNER_W}" y2="${y.toFixed(1)}" stroke="${isZero ? "#cbd5e1" : "#dbe3ec"}" stroke-dasharray="${isZero ? "none" : "2.5 2.5"}" stroke-width="${isZero ? "1.1" : "0.9"}" />`);
-        svgParts.push(`<text x="${PAD.left - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="8.25" fill="#64748b">${Number(roundedVal.toFixed(1))}%</text>`);
+        svgParts.push(`<text x="${PAD.left - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="9.5" fill="var(--pt-muted)">${Number(roundedVal.toFixed(1))}%</text>`);
       }
 
       // Axe X : repères calendaires (1er du mois, quinzaine, quart de mois, puis jours).
@@ -4226,7 +4223,7 @@ const FUSION_PRESETS = [
         const x = scaleX(tick.timestamp);
         const fraction = (tick.timestamp - startTs) / spanMs;
         svgParts.push(`<line data-x-base="${x.toFixed(1)}" x1="${x.toFixed(1)}" y1="${PAD.top}" x2="${x.toFixed(1)}" y2="${PAD.top + INNER_H}" stroke="${tick.monthStart ? "#e2e8f0" : "#f1f5f9"}" stroke-width="${tick.monthStart ? "0.9" : "0.65"}" />`);
-        svgParts.push(`<text data-x-frac="${fraction.toFixed(6)}" data-x-base="${x.toFixed(1)}" x="${x.toFixed(1)}" y="${PAD.top + INNER_H + 20}" text-anchor="middle" font-size="8.25" fill="#64748b">${tick.label}</text>`);
+        svgParts.push(`<text data-x-frac="${fraction.toFixed(6)}" data-x-base="${x.toFixed(1)}" x="${x.toFixed(1)}" y="${PAD.top + INNER_H + 20}" text-anchor="middle" font-size="9.5" fill="var(--pt-muted)">${tick.label}</text>`);
       }
       svgParts.push(`</g>`);
 
@@ -4352,7 +4349,7 @@ const FUSION_PRESETS = [
           svgParts.push(
             '<text x="' + centerX.toFixed(2) +
             '" y="' + (eventMarkerY + 3.2).toFixed(2) +
-            '" text-anchor="middle" font-size="9" font-weight="700" fill="#475569" pointer-events="none">' +
+            '" text-anchor="middle" font-size="10" font-weight="700" fill="var(--pt-muted)" pointer-events="none">' +
             count + '</text>'
           );
         }
