@@ -634,3 +634,21 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
 .pt-primary-button:hover { background:var(--pt-accent-hover) !important; }
 .pt-tool-card:hover { border-color:var(--pt-accent) !important; }
 .pt-event-item::before { background:var(--pt-accent) !important; }
+
+
+/* Dernières exceptions Tailwind qui portent encore l'ancien bleu vif. */
+#mainColumn .accent-blue-600 { accent-color:var(--pt-accent) !important; }
+#mainColumn [class~="bg-blue-50/40"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="bg-blue-50/60"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
+  background:var(--pt-accent-soft) !important;
+}
+#mainColumn .border-blue-300:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn .border-blue-500:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content .border-blue-300:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content .border-blue-500:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
+  border-color:var(--pt-accent) !important;
+}
+#mainColumn [class~="focus:border-blue-500"]:focus,
+#sideDrawer .drawer-content [class~="focus:border-blue-500"]:focus {
+  border-color:var(--pt-accent) !important;
+}
