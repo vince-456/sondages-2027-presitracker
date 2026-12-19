@@ -188,7 +188,11 @@
       if (!q) return true;
       const text = [
         group.dateLabel, group.sondeur, String(group.sample || ""),
-        ...group.scenarios.flatMap((row) => Object.keys(row.scores || {}))
+        ...group.scenarios.flatMap((row) =>
+          Object.entries(row.scores || {})
+            .filter((entry) => Number.isFinite(entry[1]))
+            .map((entry) => entry[0])
+        )
       ].join(" ").toLocaleLowerCase("fr");
       return text.includes(q);
     });
