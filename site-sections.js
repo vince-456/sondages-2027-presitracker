@@ -62,13 +62,13 @@
     let markup = "";
     [0, 10, 20, 30, 40].forEach((tick) => {
       const yy = y(tick);
-      markup += '<line x1="' + left + '" x2="' + (w - right) + '" y1="' + yy + '" y2="' + yy + '" stroke="#e9eef0" stroke-width="1"/>';
-      markup += '<text x="' + (left - 12) + '" y="' + (yy + 4) + '" fill="#84919a" font-size="12" text-anchor="end">' + tick + '%</text>';
+      markup += '<line x1="' + left + '" x2="' + (w - right) + '" y1="' + yy + '" y2="' + yy + '" stroke="var(--pt-border-soft)" stroke-width="1"/>';
+      markup += '<text x="' + (left - 12) + '" y="' + (yy + 4) + '" fill="var(--pt-muted)" font-size="12" text-anchor="end">' + tick + '%</text>';
     });
     const firstDate = waves[0].date;
     const lastDate = waves[waves.length - 1].date;
-    markup += '<text x="' + left + '" y="' + (h - 8) + '" fill="#84919a" font-size="11">' + escapeHtml(formatFrenchIsoDate(firstDate)) + '</text>';
-    markup += '<text x="' + (w - right) + '" y="' + (h - 8) + '" fill="#84919a" font-size="11" text-anchor="end">' + escapeHtml(formatFrenchIsoDate(lastDate)) + '</text>';
+    markup += '<text x="' + left + '" y="' + (h - 8) + '" fill="var(--pt-muted)" font-size="11">' + escapeHtml(formatFrenchIsoDate(firstDate)) + '</text>';
+    markup += '<text x="' + (w - right) + '" y="' + (h - 8) + '" fill="var(--pt-muted)" font-size="11" text-anchor="end">' + escapeHtml(formatFrenchIsoDate(lastDate)) + '</text>';
 
     candidates.forEach((name) => {
       const color = getCandidateColor(name, "#778899");
@@ -165,17 +165,17 @@
     const tickStep = Math.max(1, Math.ceil(max / 4));
     for (let value = 0; value <= max; value += tickStep) {
       const yy = top + plotH - (value / max) * plotH;
-      markup += '<line x1="' + left + '" x2="' + (w - right) + '" y1="' + yy + '" y2="' + yy + '" stroke="#e9eef0"/>';
-      markup += '<text x="' + (left - 10) + '" y="' + (yy + 4) + '" text-anchor="end" fill="#84919a" font-size="11">' + value + '</text>';
+      markup += '<line x1="' + left + '" x2="' + (w - right) + '" y1="' + yy + '" y2="' + yy + '" stroke="var(--pt-border-soft)"/>';
+      markup += '<text x="' + (left - 10) + '" y="' + (yy + 4) + '" text-anchor="end" fill="var(--pt-muted)" font-size="11">' + value + '</text>';
     }
     data.forEach((entry, index) => {
       const xx = left + index * step + (step - barW) / 2;
       const barH = (entry[1] / max) * plotH;
       const yy = top + plotH - barH;
-      markup += '<rect x="' + xx.toFixed(1) + '" y="' + yy.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + barH.toFixed(1) + '" rx="4" fill="#6c9b8b"/>';
-      markup += '<text x="' + (xx + barW / 2).toFixed(1) + '" y="' + (h - 25) + '" fill="#74818b" font-size="10" text-anchor="middle">' + entry[0].slice(5, 7) + '/' + entry[0].slice(2, 4) + '</text>';
+      markup += '<rect x="' + xx.toFixed(1) + '" y="' + yy.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + barH.toFixed(1) + '" rx="4" fill="var(--pt-accent)"/>';
+      markup += '<text x="' + (xx + barW / 2).toFixed(1) + '" y="' + (h - 25) + '" fill="var(--pt-muted)" font-size="10" text-anchor="middle">' + entry[0].slice(5, 7) + '/' + entry[0].slice(2, 4) + '</text>';
       if (data.length < 13 || index % 2 === 0) {
-        markup += '<text x="' + (xx + barW / 2).toFixed(1) + '" y="' + (yy - 6).toFixed(1) + '" fill="#52616b" font-size="10" text-anchor="middle">' + entry[1] + '</text>';
+        markup += '<text x="' + (xx + barW / 2).toFixed(1) + '" y="' + (yy - 6).toFixed(1) + '" fill="var(--pt-muted)" font-size="10" text-anchor="middle">' + entry[1] + '</text>';
       }
     });
     chart.innerHTML = markup;
