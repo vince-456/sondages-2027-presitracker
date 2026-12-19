@@ -3,6 +3,7 @@
   "use strict";
 
   let replayIndex = 0;
+  let replayInitialized = false;
   let replayTimer = null;
   let archivePage = 1;
   const archivePageSize = 15;
@@ -259,8 +260,26 @@
     }).join("");
   }
 
+  function ensureInstituteOptions() {
+    const select = document.getElementById("pollArchiveInstitute");
+    if (!select || !appState.dataset || select.dataset.populated === "true") return;
+    Array.from(new Set(appState.dataset.rows.map((row) => row.sondeur).filter(Boolean))).sort()
+      .forEach((name) => {
+        const option = document.createElement("option");
+        option.value = name;
+        option.textContent = name;
+        select.appendChild(option);
+      });
+    select.dataset.populated = "true";
+  }
+
   function renderSupplementaryContent() {
     if (!appState.dataset) return;
+    if (!replayInitialized) {
+      replayIndex = appState.dataset.waves.length - 1;
+      replayInitialized = true;
+    }
+    ensureInstituteOptions();
     cachedPollGroups = buildPollGroups(appState.dataset.rows);
     renderReplayTimeline();
     renderPollingRhythm();
@@ -306,27 +325,9 @@
     });
   }
 
-  const originalRenderAll = window.renderAll;
-  // renderAll is a top-level function declaration, so the wrapper is assigned
-  // from the global object only in browsers where it is exposed.
-  if (typeof originalRenderAll === "function") {
-    window.renderAll = function () {
-      originalRenderAll.apply(this, arguments);
-      renderSupplementaryContent();
-    };
-  }
+  window.renderSupplementaryContent = renderSupplementaryContent;
 
   window.addEventListener("DOMContentLoaded", function () {
-    const institute = document.getElementById("pollArchiveInstitute");
-    if (institute && appState && appState.dataset) {
-      Array.from(new Set(appState.dataset.rows.map((row) => row.sondeur).filter(Boolean))).sort()
-        .forEach((name) => {
-          const option = document.createElement("option");
-          option.value = name;
-          option.textContent = name;
-          institute.appendChild(option);
-        });
-    }
     bindSupplementaryControls();
     if (appState && appState.dataset) renderSupplementaryContent();
   });
