@@ -655,7 +655,7 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
 
 
 /* Espace de travail élargi : redonner au graphique une vraie largeur sur desktop. */
-main.max-w-\\[1440px\\] { max-width:1600px !important; }
+body > main.flex-1 { max-width:1600px !important; }
 .site-header-inner { width:min(100% - 3rem,1500px) !important; }
 .site-description,.site-update-line,.latest-polls {
   width:min(100% - 3rem,1500px) !important;
