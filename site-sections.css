@@ -280,12 +280,12 @@ main.max-w-\\[1440px\\] { padding-top:.55rem !important; }
 #mainColumn .text-slate-600:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .text-slate-500:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .text-slate-400:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   color:var(--pt-muted) !important;
 }
-#mainColumn .bg-white:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag)\\/70,
-#mainColumn .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag)\\/80,#mainColumn .bg-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
+#mainColumn .bg-white:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn [class~="bg-slate-50/70"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="bg-slate-50/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .bg-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   background-color:var(--pt-surface-soft) !important;
 }
 #mainColumn .border-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .border-slate-200:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .border-slate-200:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag)\\/80,#mainColumn .border-slate-200:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag)\\/90 {
+#mainColumn [class~="border-slate-200/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn [class~="border-slate-200/90"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   border-color:var(--pt-border) !important;
 }
 #mainColumn input:not([type="range"]),#mainColumn select {
@@ -323,7 +323,7 @@ main.max-w-\\[1440px\\] { padding-top:.55rem !important; }
 #sideDrawer .drawer-content .text-slate-400:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) { color:var(--pt-muted) !important; }
 #sideDrawer .drawer-content .bg-white:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) { background:var(--pt-surface) !important; }
 #sideDrawer .drawer-content .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#sideDrawer .drawer-content .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag)\\/80,
+#sideDrawer .drawer-content [class~="bg-slate-50/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #sideDrawer .drawer-content .bg-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) { background:var(--pt-surface-soft) !important; }
 #sideDrawer .drawer-content section,
 #sideDrawer .drawer-content .border-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
@@ -537,11 +537,11 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
   background-color:var(--pt-surface) !important;
 }
 #mainColumn .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .bg-slate-50\\/70:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .bg-slate-50\\/80:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="bg-slate-50/70"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="bg-slate-50/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #mainColumn .bg-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #sideDrawer .drawer-content .bg-slate-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#sideDrawer .drawer-content .bg-slate-50\\/80:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content [class~="bg-slate-50/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #sideDrawer .drawer-content .bg-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   background-color:var(--pt-surface-soft) !important;
 }
@@ -554,8 +554,8 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
 }
 #mainColumn .border-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #mainColumn .border-slate-200:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .border-slate-200\\/80:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .border-slate-200\\/90:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="border-slate-200/80"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#mainColumn [class~="border-slate-200/90"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #sideDrawer .drawer-content .border-slate-100:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
 #sideDrawer .drawer-content .border-slate-200:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   border-color:var(--pt-border) !important;
@@ -571,7 +571,7 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
   border-color:var(--pt-accent) !important;
 }
 #mainColumn .bg-blue-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
-#mainColumn .bg-blue-50\\/60:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
+#mainColumn [class~="bg-blue-50/60"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   background:var(--pt-accent-soft) !important;
 }
 #mainColumn .text-blue-700:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
@@ -579,25 +579,25 @@ html,body { background:var(--pt-bg) !important; color:var(--pt-ink) !important; 
 .pt-eyebrow,.pt-tool-kicker,.pt-event-date,.pt-tool-link,.pt-archive-table details summary {
   color:var(--pt-accent) !important;
 }
-#mainColumn .hover\\:bg-blue-50:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag):hover {
+#mainColumn [class~="hover:bg-blue-50"]:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag):hover {
   background:var(--pt-accent-soft) !important;
 }
-#mainColumn .hover\\:bg-blue-700:hover { background:var(--pt-accent-hover) !important; }
-#mainColumn .hover\\:text-blue-700:hover { color:var(--pt-accent) !important; }
-#mainColumn .hover\\:bg-slate-50\\/70:hover,
-#mainColumn .hover\\:bg-slate-50:hover,
-#mainColumn .hover\\:bg-slate-100:hover,
-#sideDrawer .hover\\:bg-slate-50:hover,
-#sideDrawer .hover\\:bg-slate-200:hover {
+#mainColumn [class~="hover:bg-blue-700"]:hover { background:var(--pt-accent-hover) !important; }
+#mainColumn [class~="hover:text-blue-700"]:hover { color:var(--pt-accent) !important; }
+#mainColumn [class~="hover:bg-slate-50/70"]:hover,
+#mainColumn [class~="hover:bg-slate-50"]:hover,
+#mainColumn [class~="hover:bg-slate-100"]:hover,
+#sideDrawer [class~="hover:bg-slate-50"]:hover,
+#sideDrawer [class~="hover:bg-slate-200"]:hover {
   background:var(--pt-surface-soft) !important;
 }
-#mainColumn .text-slate-900,#mainColumn .text-slate-800,
-#sideDrawer .drawer-content .text-slate-900,#sideDrawer .drawer-content .text-slate-800 {
+#mainColumn .text-slate-900:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .text-slate-800:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content .text-slate-900:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#sideDrawer .drawer-content .text-slate-800:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   color:var(--pt-ink) !important;
 }
-#mainColumn .text-slate-600,#mainColumn .text-slate-500,#mainColumn .text-slate-400,
-#sideDrawer .drawer-content .text-slate-600,#sideDrawer .drawer-content .text-slate-500,
-#sideDrawer .drawer-content .text-slate-400 {
+#mainColumn .text-slate-600:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .text-slate-500:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#mainColumn .text-slate-400:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content .text-slate-600:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),#sideDrawer .drawer-content .text-slate-500:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag),
+#sideDrawer .drawer-content .text-slate-400:not(.fusion-preset-btn):not(.fusion-family-btn):not(.family-pick-btn):not(.family-tag) {
   color:var(--pt-muted) !important;
 }
 
